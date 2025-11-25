@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "532474089524",
+    "project_id": "fir-example-5dfc9",
+    "storage_bucket": "fir-example-5dfc9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:532474089524:android:9e15db92173fa9a2ba3a61",
+        "android_client_info": {
+          "package_name": "mx.edu.utng.arg.firebaseexample"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpV0wsC7juEm2LNxSbz-h6DUGvb5kv9RM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
